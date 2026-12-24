@@ -1,0 +1,33 @@
+# Local reference files
+file_structure.txt
+
+# Secrets and environment files
+.env
+*.env
+credentials.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# VS Code and IDE files
+.vscode/
+.idea/
+
+# Databricks local files
+.databricks/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

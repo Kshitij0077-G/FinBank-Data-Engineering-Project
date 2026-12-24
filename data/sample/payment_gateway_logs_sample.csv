@@ -1,0 +1,11 @@
+txn_id,gateway_name,gateway_status,response_code,processing_time_ms,device_type,geo_location,processed_timestamp
+30001,Stripe,SUCCESS,00,1474,ATM,Mumbai,2024-01-01 00:03:38
+30002,BillDesk,SUCCESS,00,125,Mobile,Chennai,2024-01-01 00:46:50
+30003,Stripe,SUCCESS,00,1229,POS,Mumbai,2024-01-01 00:52:17
+30004,Stripe,SUCCESS,00,1384,ATM,Pune,2024-01-01 01:24:23
+30005,Stripe,SUCCESS,00,1411,ATM,Chennai,2024-01-01 01:53:38
+30006,BillDesk,SUCCESS,00,342,Mobile,Delhi,2024-01-01 03:52:37
+30007,Razorpay,SUCCESS,00,1353,Desktop,Bangalore,2024-01-01 04:02:59
+30008,Stripe,SUCCESS,00,148,POS,Mumbai,2024-01-01 04:50:23
+30009,BillDesk,SUCCESS,00,219,POS,Bangalore,2024-01-01 05:20:07
+30010,BillDesk,SUCCESS,00,433,ATM,Mumbai,2024-01-01 05:35:57

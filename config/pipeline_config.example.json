@@ -1,0 +1,51 @@
+{
+  "note": "Reference configuration only. Do not add passwords, tokens, or secret values in this file.",
+  "project_name": "FinBank-Data-Engineering-Project",
+  "source_systems": {
+    "supabase_postgres": {
+      "host": "<SUPABASE_HOST>",
+      "port": 5432,
+      "database": "postgres",
+      "schema": "public",
+      "tables": [
+        "accounts",
+        "branches",
+        "customers",
+        "transactions"
+      ]
+    },
+    "unity_catalog_volume": {
+      "volume_path": "/Volumes/banking/source/volume",
+      "schema_location": "/Volumes/banking/source/volume/_schema",
+      "checkpoint_location": "/Volumes/banking/source/volume/_checkpoints",
+      "files": [
+        "credit_bureau_reports",
+        "payment_gateway_logs"
+      ]
+    }
+  },
+  "databricks": {
+    "catalog": "banking",
+    "schemas": [
+      "bronze",
+      "silver",
+      "gold",
+      "metadata"
+    ],
+    "secret_scope": "banking-scope",
+    "master_pipeline": "FinBank_Master_Pipeline",
+    "tasks": [
+      "Source_To_Silver_BLOB",
+      "Source_To_Silver_POSTGRES",
+      "Silver_To_Gold",
+      "FinBank_Dashboard",
+      "Send_Email_Notification"
+    ]
+  },
+  "email_notification": {
+    "enabled": true,
+    "sender_email": "<SENDER_EMAIL>",
+    "receiver_email": "<RECEIVER_EMAIL>",
+    "subject": "FinBank | SUCCESS | End to End Run"
+  }
+}
